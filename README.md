@@ -2,4 +2,4 @@
 For Elzero Web School Git Course
 
 
-## Prject Notes
+## Project Notes
